@@ -59,8 +59,16 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto max-w-7xl px-6 py-6">
-          <p className="text-center text-xs text-white/50">{t('footer.copyright')}</p>
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-2 px-6 py-6 sm:flex-row sm:justify-between">
+          <p className="text-xs text-white/50">{t('footer.copyright')}</p>
+          <a
+            href="https://hemsidor.agiletransition.se"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs text-white/40 transition-colors hover:text-white/60"
+          >
+            {t('footer.credit')}
+          </a>
         </div>
       </div>
     </footer>

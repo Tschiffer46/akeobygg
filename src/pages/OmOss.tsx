@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import FadeIn from '../components/ui/FadeIn'
 import SectionHeading from '../components/ui/SectionHeading'
+import { partners } from '../data/partners'
 
 const values = [
   { titleKey: 'about.value_quality_title', textKey: 'about.value_quality_text', icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z' },
@@ -98,6 +99,28 @@ export default function OmOss() {
             className="mx-auto mt-10 max-w-md rounded-xl shadow-lg"
           />
         </FadeIn>
+      </section>
+
+      {/* Partners */}
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn>
+            <SectionHeading title={t('about.partners_title')} subtitle={t('about.partners_subtitle')} />
+          </FadeIn>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {partners.map((partner, i) => (
+              <FadeIn key={i}>
+                <div className="rounded-xl bg-white p-6 shadow-md">
+                  <span className="mb-3 inline-block rounded-full bg-ak-accent/10 px-3 py-1 text-xs font-semibold text-ak-accent">
+                    {partner.category}
+                  </span>
+                  <h3 className="text-lg font-semibold text-ak-charcoal">{partner.name}</h3>
+                  <p className="mt-2 text-sm text-ak-text-light">{partner.description}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
       </section>
     </>
   )

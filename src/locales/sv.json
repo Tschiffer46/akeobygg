@@ -41,7 +41,9 @@
     "step4_title": "Överlämning",
     "step4_text": "Vi går igenom allt tillsammans och säkerställer att du är nöjd innan vi lämnar över nycklarna.",
     "network_title": "Vårt nätverk",
-    "network_text": "Axel samarbetar med ett brett nätverk av specialiserade hantverkare — elektriker, rörmokare, plåtslagare och fler. Det innebär att vi kan erbjuda en helhetslösning för ditt byggprojekt, utan att du behöver koordinera flera leverantörer."
+    "network_text": "Axel samarbetar med ett brett nätverk av specialiserade hantverkare — elektriker, rörmokare, plåtslagare och fler. Det innebär att vi kan erbjuda en helhetslösning för ditt byggprojekt, utan att du behöver koordinera flera leverantörer.",
+    "partners_title": "Våra partners",
+    "partners_subtitle": "Vi samarbetar med pålitliga företag inom olika specialområden för att leverera kompletta lösningar"
   },
   "services": {
     "title": "Våra tjänster",
@@ -114,6 +116,7 @@
     "description": "Byggföretag i Hjärup, Skåne. Nybyggnation och tillbyggnader med kvalitet och personligt engagemang.",
     "quick_links": "Snabblänkar",
     "contact": "Kontakt",
-    "copyright": "© 2025 AKEO Bygg AB. Alla rättigheter förbehållna."
+    "copyright": "© 2025 AKEO Bygg AB. Alla rättigheter förbehållna.",
+    "credit": "Hemsidan skapad av Agile Transition Management AB"
   }
 }
